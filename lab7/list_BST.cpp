@@ -47,7 +47,6 @@ class BST{
             }
             else{
                 root->cnt++;
-                root->size++;
             }
             node::update(root);
         }

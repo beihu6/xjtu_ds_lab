@@ -52,11 +52,16 @@ int main(){
 
     find_solution(dp,weight,n,total_volume);
 
+    if(solution.size()==0){
+        cout<<"没有方案"<<endl;
+    }
+    else{
     for(auto &s:solution){
         while(!s.empty()){
             cout<<s.top()<<" ";
             s.pop();
         }
         cout<<endl;
+    }
     }
 }
